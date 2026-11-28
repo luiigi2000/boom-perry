@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://dltiy2eydymhj"]
 
 [ext_resource type="Script" uid="uid://c8k8mquma26rw" path="res://bubble_image.gd" id="1_6vaub"]
-[ext_resource type="Texture2D" uid="uid://bbg75modqko6r" path="res://Assets/clownfish-removebg-preview.png" id="2_jveic"]
+[ext_resource type="Texture2D" uid="uid://ph8yg678bme4" path="res://Assets/Octopus.png" id="2_jveic"]
+[ext_resource type="Texture2D" uid="uid://bbg75modqko6r" path="res://Assets/ClownFish.png" id="3_qmb1g"]
+[ext_resource type="Texture2D" uid="uid://demafcbj2yf8a" path="res://Assets/Sea Turtle.png" id="4_h8w0r"]
+[ext_resource type="Texture2D" uid="uid://cafwueie3fmwn" path="res://Assets/Crab.png" id="5_05057"]
 
-[node name="BubbleImage" type="Sprite2D" unique_id=417520553]
+[node name="BubbleImageScene" type="Node2D" unique_id=969418556]
+scale = Vector2(0.75, 0.75)
 script = ExtResource("1_6vaub")
-meshes = Array[Texture2D]([ExtResource("2_jveic")])
+meshes = Array[Texture2D]([ExtResource("3_qmb1g"), ExtResource("2_jveic"), ExtResource("4_h8w0r"), ExtResource("5_05057")])
+
+[node name="BubbleImage" type="Sprite2D" parent="." unique_id=417520553]
+position = Vector2(1152, 0)

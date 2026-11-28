@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbg75modqko6r"
-path="res://.godot/imported/clownfish-removebg-preview.png-0635ee31a8a705820ec14c2a97164687.ctex"
+uid="uid://b70jx72eeexh7"
+path="res://.godot/imported/mine.png-7f0ce2c70462aa99165c39ef0c5f7568.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/clownfish-removebg-preview.png"
-dest_files=["res://.godot/imported/clownfish-removebg-preview.png-0635ee31a8a705820ec14c2a97164687.ctex"]
+source_file="res://Assets/mine.png"
+dest_files=["res://.godot/imported/mine.png-7f0ce2c70462aa99165c39ef0c5f7568.ctex"]
 
 [params]
 
@@ -26,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

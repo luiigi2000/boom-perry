@@ -1,12 +1,25 @@
-extends Sprite2D
+extends Node2D
 
 @export var meshes: Array[Texture2D]
 var outline_array = []
 var spawned_bubbles = []
 var directions = [Vector2(-1,0),Vector2(0,1),Vector2(1,0),Vector2(0,-1)]
 # Called when the node enters the scene tree for the first time.
+
+func _process(delta: float) -> void:
+	if get_child_count()-2 <= 0:
+		Autoload.main.spawn_bubbles()
+		queue_free()
+
 func _ready() -> void:
-	var image = meshes[0].get_image()
+	var mesh = meshes.pick_random()
+	var image = mesh.get_image()
+
+	var discovery = preload("res://discovery.tscn").instantiate()
+	
+	add_child(discovery)
+	discovery.display_discovery(str(mesh).get_slice("/",3).get_slice(".",0))
+	
 	for x in image.get_width():
 		for y in image.get_height():
 			var pos = Vector2(x,y)
@@ -14,7 +27,8 @@ func _ready() -> void:
 			if pixelv != Color(0.0,0.0,0.0,0.0):
 				check_neighbor(pos,pixelv,image)
 	draw_bubbles()
-				
+	
+
 
 func check_neighbor(pos: Vector2,pixelv: Color, image: Image):
 	var push_debounce = false
@@ -31,13 +45,15 @@ func draw_bubbles():
 	for pos in outline_array:
 		var too_close = false
 		for i in spawned_bubbles:
-			if pos.distance_to(i) < 30:
+			if pos.distance_to(i) < 10:
 				too_close = true
 				break
 				
 		if not too_close:
 			spawned_bubbles.append(pos)
 			var bubble = preload("res://bubble.tscn").instantiate()
-			bubble.position = pos * Vector2(2,2)
+			bubble.position = $BubbleImage.position + (pos*2) + Vector2(0,324)/3 
 			add_child(bubble)
+
+			
 	

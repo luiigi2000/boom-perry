@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dkyqvbxvefl36"]
+
+[ext_resource type="Script" uid="uid://1dx8evmyvyvg" path="res://discovery.gd" id="1_o5noo"]
+[ext_resource type="FontFile" uid="uid://h6gvt53enksi" path="res://Assets/Spicy Sale.ttf" id="2_ogldr"]
+
+[node name="Discovery" type="Node2D" unique_id=1456873124]
+script = ExtResource("1_o5noo")
+
+[node name="Text" type="RichTextLabel" parent="." unique_id=1314798069]
+z_index = -1
+custom_minimum_size = Vector2(1152, 0)
+offset_top = 324.0
+offset_right = 1152.0
+offset_bottom = 364.0
+theme_override_fonts/normal_font = ExtResource("2_ogldr")
+theme_override_font_sizes/normal_font_size = 60
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1

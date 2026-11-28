@@ -15,6 +15,10 @@ run/main_scene="uid://dob171gm6muro"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Autoload="*uid://104vdm3nmj1d"
+
 [display]
 
 window/stretch/mode="canvas_items"
@@ -38,6 +42,9 @@ folder_colors={
 SlowDown=""
 main_camera=""
 score=""
+bubble=""
+main=""
+player=""
 
 [gui]
 
