@@ -16,6 +16,9 @@ The amount of bubbles you pop and lives left are displayed in the top right of t
 
 The difficulty increases the amount of time it can take for a mine to spawn. One mine blows up all the rest, but don't worry, the others will not affect you.
 
-**This project does not utilize generative AI!**
+This project does not utilize generative AI!
+
+**Find the game at: https://luiigi2000z.itch.io/boom-perry**
+<img width="919" height="514" alt="gitdev" src="https://github.com/user-attachments/assets/ee9afe49-f6c9-4941-b3e5-d4c37c3f1a34" />
 
 Good luck!
