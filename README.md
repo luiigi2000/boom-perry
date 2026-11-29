@@ -1,2 +1,17 @@
-# boom-perry
+#This is boom perry!
 
+The octopus's name is perry and well, you will see what happens...
+
+The goals of the game is to pop as many bubbles before going BOOOM!!!! (don't touch the sea mines)
+
+This is also slightly an educational game, teaching what sea animals look like! There are 13 so far: crab, dolphin, hammerhead, humpback whale, jellyfish, manta ray, octopus, sea horse, sea turtle, starfish, clownfish, conch shell and another secret item ;).
+
+Hold space in order to charge a directional bounce and release to fly in the direction of your mouse. 
+
+Perry can use his directional blast twice until he hits a wall to recharge.
+
+The amount of bubbles you pop and lives left are displayed in the top right of the screen. 
+
+The difficulty increases the amount of time it can take for a mine to spawn. One mine blows up all the rest, but don't worry, the others will not affect you.
+
+Good luck!
