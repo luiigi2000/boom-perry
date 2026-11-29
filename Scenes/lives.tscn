@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cgu2mhg63um03"]
+
+[ext_resource type="Texture2D" uid="uid://bixf634lbcvwc" path="res://Assets/craftpix-net-800891-octopus-jellyfish-shark-and-turtle-free-sprite-pixel-art/1/Idle.png" id="1_40ilm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40ilm"]
+atlas = ExtResource("1_40ilm")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xj1q3"]
+atlas = ExtResource("1_40ilm")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r11ep"]
+atlas = ExtResource("1_40ilm")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1v4y"]
+atlas = ExtResource("1_40ilm")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oknbp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40ilm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xj1q3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r11ep")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1v4y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Lives" type="Node2D" unique_id=1764530773]
+
+[node name="Life" type="AnimatedSprite2D" parent="." unique_id=350835098]
+sprite_frames = SubResource("SpriteFrames_oknbp")
+autoplay = "default"
+frame_progress = 0.82755494
+
+[node name="Life2" type="AnimatedSprite2D" parent="." unique_id=158405380]
+position = Vector2(20, 0)
+sprite_frames = SubResource("SpriteFrames_oknbp")
+autoplay = "default"
+frame_progress = 0.39677715
+
+[node name="Life3" type="AnimatedSprite2D" parent="." unique_id=853113606]
+position = Vector2(40, 0)
+sprite_frames = SubResource("SpriteFrames_oknbp")
+autoplay = "default"
+frame_progress = 0.96616644

@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bjnektg4n63sd"]
+
+[ext_resource type="Script" uid="uid://c75dotnr3d2up" path="res://Scripts/mine.gd" id="1_i6hay"]
+[ext_resource type="Texture2D" uid="uid://b70jx72eeexh7" path="res://Assets/animations/mine.png" id="1_iuis7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i6hay"]
+radius = 52.009613
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i6hay"]
+atlas = ExtResource("1_iuis7")
+region = Rect2(0, 0, 154, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i213m"]
+atlas = ExtResource("1_iuis7")
+region = Rect2(154, 0, 154, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vanlv"]
+atlas = ExtResource("1_iuis7")
+region = Rect2(308, 0, 154, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3yfb"]
+atlas = ExtResource("1_iuis7")
+region = Rect2(462, 0, 154, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2wuje"]
+atlas = ExtResource("1_iuis7")
+region = Rect2(616, 0, 154, 768)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5adda"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i6hay")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i213m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vanlv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3yfb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2wuje")
+}],
+"loop": 0,
+"name": &"Explode",
+"speed": 5.0
+}]
+
+[node name="Mine" type="Area2D" unique_id=962907673 groups=["mine"]]
+z_index = -1
+script = ExtResource("1_i6hay")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=585650382]
+position = Vector2(-2, -1)
+shape = SubResource("CircleShape2D_i6hay")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=145882418]
+position = Vector2(-1, 302)
+sprite_frames = SubResource("SpriteFrames_5adda")
+animation = &"Explode"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1295023680]
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

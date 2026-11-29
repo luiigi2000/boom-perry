@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dfhh6fxnm8o65"]
+
+[ext_resource type="Script" uid="uid://dfkiw27vtsviq" path="res://Scripts/end_screen.gd" id="1_abjgy"]
+[ext_resource type="FontFile" uid="uid://h6gvt53enksi" path="res://Assets/fonts/Spicy Sale.ttf" id="2_xu7hh"]
+[ext_resource type="Texture2D" uid="uid://681x6ta8cilb" path="res://Assets/craftpix-net-917640-free-underwater-world-pixel-art-backgrounds/background 1/orig_big.png" id="3_xu7hh"]
+
+[node name="EndScreen" type="Node2D" unique_id=1137374164]
+script = ExtResource("1_abjgy")
+
+[node name="Text" type="RichTextLabel" parent="." unique_id=613134535]
+z_index = -1
+custom_minimum_size = Vector2(1152, 0)
+offset_right = 1152.0
+offset_bottom = 40.0
+theme_override_fonts/normal_font = ExtResource("2_xu7hh")
+theme_override_font_sizes/normal_font_size = 60
+bbcode_enabled = true
+text = "eeeeeeee"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OrigBig" type="Sprite2D" parent="." unique_id=1236997853]
+z_index = -2
+position = Vector2(587, 162)
+texture = ExtResource("3_xu7hh")
+
+[node name="Button" type="Button" parent="." unique_id=432530007]
+offset_left = 517.0
+offset_top = 422.0
+offset_right = 711.0
+offset_bottom = 484.0
+theme_override_fonts/font = ExtResource("2_xu7hh")
+theme_override_font_sizes/font_size = 50
+flat = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Button" unique_id=120458155]
+custom_minimum_size = Vector2(1000, 200)
+layout_mode = 0
+offset_left = -402.0
+offset_right = 598.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_xu7hh")
+theme_override_font_sizes/normal_font_size = 50
+bbcode_enabled = true
+text = "[wave]Replay[/wave]"
+scroll_active = false
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

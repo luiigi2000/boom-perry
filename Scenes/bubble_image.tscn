@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dltiy2eydymhj"]
+
+[ext_resource type="Script" uid="uid://c8k8mquma26rw" path="res://Scripts/bubble_image.gd" id="1_m5n8v"]
+[ext_resource type="Texture2D" uid="uid://bbg75modqko6r" path="res://Assets/bubble_images/ClownFish.png" id="2_cyxr5"]
+[ext_resource type="Texture2D" uid="uid://ph8yg678bme4" path="res://Assets/bubble_images/Octopus.png" id="3_pmncm"]
+[ext_resource type="Texture2D" uid="uid://demafcbj2yf8a" path="res://Assets/bubble_images/Sea Turtle.png" id="4_yik7n"]
+[ext_resource type="Texture2D" uid="uid://cafwueie3fmwn" path="res://Assets/bubble_images/Crab.png" id="5_2dqpx"]
+[ext_resource type="Texture2D" uid="uid://br58f5w7q5iqg" path="res://Assets/bubble_images/Sea Horse.png" id="5_cyxr5"]
+[ext_resource type="Texture2D" uid="uid://xgael81cocid" path="res://Assets/bubble_images/Conch Shell.png" id="7_pmncm"]
+[ext_resource type="Texture2D" uid="uid://cf2kpaslblwe" path="res://Assets/bubble_images/Manta Ray.png" id="8_yik7n"]
+[ext_resource type="Texture2D" uid="uid://boi605vumiico" path="res://Assets/bubble_images/Hammerhead Shark.png" id="9_2dqpx"]
+[ext_resource type="Texture2D" uid="uid://gmpydw2bdld0" path="res://Assets/bubble_images/Humpback Whale.png" id="10_xq0v4"]
+[ext_resource type="Texture2D" uid="uid://bxbq46qpuakdh" path="res://Assets/bubble_images/Jellyfish.png" id="11_x60n4"]
+[ext_resource type="Texture2D" uid="uid://d4lnhxhvcqg40" path="res://Assets/bubble_images/Fortnite Pirate Token.png" id="12_0103a"]
+[ext_resource type="Texture2D" uid="uid://rwa523bj1dqr" path="res://Assets/bubble_images/Starfish.png" id="13_piksh"]
+[ext_resource type="Texture2D" uid="uid://cb87bnndc2itl" path="res://Assets/bubble_images/Dolphin.png" id="14_piksh"]
+
+[node name="BubbleImageScene" type="Node2D" unique_id=969418556]
+scale = Vector2(0.75, 0.75)
+script = ExtResource("1_m5n8v")
+meshes = Array[Texture2D]([ExtResource("2_cyxr5"), ExtResource("5_2dqpx"), ExtResource("3_pmncm"), ExtResource("5_cyxr5"), ExtResource("4_yik7n"), ExtResource("7_pmncm"), ExtResource("8_yik7n"), ExtResource("9_2dqpx"), ExtResource("10_xq0v4"), ExtResource("11_x60n4"), ExtResource("12_0103a"), ExtResource("13_piksh"), ExtResource("14_piksh")])
+
+[node name="BubbleImage" type="Sprite2D" parent="." unique_id=417520553]
+position = Vector2(1152, 0)

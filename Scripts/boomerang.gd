@@ -28,14 +28,15 @@ func _process(delta: float) -> void:
 	cam.position = lerp(cam.position,get_viewport_rect().size * Vector2(.5,.5), .05)
 	cam.zoom = lerp(cam.zoom, Vector2(1, 1), 1)
 	#cam.position = lerp(cam.position,position,.001)
-	if position.x > get_viewport_rect().size.x/2:
-		$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,3*PI/2,.1)
-	elif position.x < get_viewport_rect().size.x/2:
-		$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,PI/2,.1)
-	if position.y > get_viewport_rect().size.y/2:
-		$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,2*PI,.1)
-	elif position.x < get_viewport_rect().size.y/2:
-		$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,PI,.1)
+	if not Input.is_action_pressed("blast"):
+		if position.x > get_viewport_rect().size.x/2:
+			$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,3*PI/2,.1)
+		elif position.x < get_viewport_rect().size.x/2:
+			$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,PI/2,.1)
+		if position.y > get_viewport_rect().size.y/2:
+			$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,2*PI,.1)
+		elif position.x < get_viewport_rect().size.y/2:
+			$AnimatedSprite2D.rotation = lerp_angle($AnimatedSprite2D.rotation,PI,.1)
 
 
 func _on_reset_timer_timeout() -> void:

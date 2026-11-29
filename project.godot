@@ -11,9 +11,8 @@ config_version=5
 [application]
 
 config/name="Boom Perry"
-run/main_scene="uid://dob171gm6muro"
+run/main_scene="uid://dc4i0j21s7eho"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
 
 [autoload]
 
@@ -31,8 +30,9 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 [file_customization]
 
 folder_colors={
+"res://Assets/": "teal",
+"res://Assets/bubble_images/": "blue",
 "res://Scenes/": "yellow",
-"res://Scenes/RigidBodies/": "red",
 "res://Scripts/": "blue",
 "res://addons/": "purple"
 }
