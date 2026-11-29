@@ -12,5 +12,11 @@ func _process(delta: float) -> void:
 
 
 func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://start_screen.tscn")
 	Autoload.reset()
+	if $DifButton/OptionButton.selected != -1:
+		Autoload.difficulty = $DifButton/OptionButton.selected
+	get_tree().change_scene_to_file("res://Scenes/main.tscn")
+
+
+func _on_dif_button_pressed() -> void:
+	$DifButton/OptionButton.show_popup()

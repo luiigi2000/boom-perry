@@ -7,7 +7,6 @@ func _ready() -> void:
 	$MainCamera.make_current()
 	spawn_bubbles()
 	Autoload.main = self
-	print(12-2*Autoload.difficulty)
 	while true:
 		if not Autoload.difficulty == 1:
 			await get_tree().create_timer(randf_range(1,14-2*Autoload.difficulty)).timeout

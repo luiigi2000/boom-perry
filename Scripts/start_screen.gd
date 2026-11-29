@@ -12,6 +12,8 @@ func _process(delta: float) -> void:
 
 
 func _on_button_pressed() -> void:
+	if $DifButton/OptionButton.selected == -1:
+		$DifButton/OptionButton.selected = 3
 	Autoload.difficulty = $DifButton/OptionButton.selected
 	get_tree().change_scene_to_file("res://Scenes/main.tscn")
 
