@@ -2,7 +2,7 @@ This is boom perry!
 
 The octopus's name is perry and well, you will see what happens...
 
-The goals of the game is to pop as many bubbles before going BOOOM!!!! (don't touch the sea mines)
+The goal of the game is to pop as many bubbles before going BOOOM!!!! (don't touch the sea mines)
 
 This is also slightly an educational game, teaching what sea animals look like! There are 13 so far: crab, dolphin, hammerhead, humpback whale, jellyfish, manta ray, octopus, sea horse, sea turtle, starfish, clownfish, conch shell and another secret item ;).
 
