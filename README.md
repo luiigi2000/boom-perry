@@ -16,6 +16,6 @@ The amount of bubbles you pop and lives left are displayed in the top right of t
 
 The difficulty increases the amount of time it can take for a mine to spawn. One mine blows up all the rest, but don't worry, the others will not affect you.
 
-**This project does not utilize generative AI**
+**This project does not utilize generative AI!**
 
 Good luck!
